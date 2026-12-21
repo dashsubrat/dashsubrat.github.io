@@ -1,15 +1,28 @@
 {
-  "lastScraped": "2026-12-20T10:08:48.182729+00:00",
-  "lastAutopilotRun": "2026-12-20T10:08:48.182729+00:00",
+  "lastScraped": "2026-12-21T11:49:40.914492+00:00",
+  "lastAutopilotRun": "2026-12-21T11:49:40.914492+00:00",
   "source": "https://ayumilove.net/raid-shadow-legends-list-of-champions-by-affinity/",
-  "gistVersion": 1,
+  "gistVersion": 6,
   "counts": {
     "mythical": 36,
     "void": 99,
     "nonVoid": 304,
     "total": 439
   },
-  "recentlyAdded": [],
+  "recentlyAdded": [
+    {
+      "name": "Krateion the Inkseer",
+      "rarity": "mythical"
+    },
+    {
+      "name": "Jaxios Zale",
+      "rarity": "void"
+    },
+    {
+      "name": "Celeste the Winterstar",
+      "rarity": "nonvoid"
+    }
+  ],
   "mythicalChampions": [
     "Alaz the Sunbearer",
     "Anaxia the Reborn",
